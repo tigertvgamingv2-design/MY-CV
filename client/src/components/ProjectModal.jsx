@@ -59,8 +59,8 @@ export default function ProjectModal() {
           {project.images && (
             <figure className="modal__shots">
               {project.images.map((im) => (
-                <a key={im.src} href={im.src} target="_blank" rel="noreferrer" aria-label={`Open full size: ${im.alt}`}>
-                  <img src={im.src} alt={im.alt} width="1440" height="900" />
+                <a key={im.src} href={`${import.meta.env.BASE_URL}${im.src.replace(/^\//, '')}`} target="_blank" rel="noreferrer" aria-label={`Open full size: ${im.alt}`}>
+                  <img src={`${import.meta.env.BASE_URL}${im.src.replace(/^\//, '')}`} alt={im.alt} width="1440" height="900" />
                 </a>
               ))}
               {project.imageNote && <figcaption className="muted small">{project.imageNote}</figcaption>}

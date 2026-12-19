@@ -92,7 +92,7 @@ export default function Projects() {
                   onClick={() => openProject(p)}
                   aria-label={`View details for ${p.name}`}
                 >
-                  {p.images && <img className="project__img" src={p.images[0].src} alt={p.images[0].alt} width="1440" height="900" loading="lazy" />}
+                  {p.images && <img className="project__img" src={`${import.meta.env.BASE_URL}${p.images[0].src.replace(/^\//, '')}`} alt={p.images[0].alt} width="1440" height="900" loading="lazy" />}
                   <div className="project__top">
                     <svg className="project__icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
                     {p.demo ? <span className="pill pill--live">Live demo</span> : p.featured && <span className="pill">Featured</span>}
