@@ -47,3 +47,8 @@ pdf/
 
 # Session files
 .copilot/
+
+# But DO track the built dist folder with images
+!client/dist/
+!client/dist/projects/
+!client/dist/projects/*.webp
