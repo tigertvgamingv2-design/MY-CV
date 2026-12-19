@@ -2,6 +2,10 @@
 
 React (Vite) frontend + Node.js (Express) API.
 
+**🚀 [NOW HOSTED ON GITHUB! Click here to view →](https://tigertvgamingv2-design.github.io/MY-CV/)**
+
+📖 [Setup & Deployment Guide →](./DEPLOYMENT-COMPLETE.md) | 📚 [Hosting Options →](./HOSTING-GUIDE.md) | 🔄 [Project Management →](./SETUP-COMPLETE.md)
+
 ## Run it
 
 ```bash
