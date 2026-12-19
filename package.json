@@ -1,0 +1,21 @@
+{
+  "name": "blake-shepherd-cv",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive CV for Blake Shepherd — React frontend + Node/Express API",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "build": "npm install --prefix server --omit=dev && npm install --prefix client --include=dev && npm run build --prefix client",
+    "update:projects": "node update-projects.js",
+    "update:projects:watch": "npm run update:projects && node -e \"setInterval(() => { require('child_process').execSync('node update-projects.js', { stdio: 'inherit' }); }, 3600000);\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+npm-debug.log
+npm-error.log
+yarn-error.log
+pnpm-debug.log
+
+# Build artifacts
+client/dist/
+build/
+dist/
+*.zip
+*.tar.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+server/.env
+server/data/messages.json
+
+# Testing
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project-specific
+cv-pterodactyl.zip
+cv-full.zip
+client.zip
+projects.json
+projects/
+kitchen-display/data/archive/
+kitchen-display/public/photos-inbox/
+pdf/
+
+# Session files
+.copilot/

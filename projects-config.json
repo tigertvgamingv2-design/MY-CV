@@ -1,0 +1,56 @@
+{
+  "description": "Project management configuration for Blake Shepherd's portfolio",
+  "lastUpdated": "2024-12-19",
+  "repositories": [
+    {
+      "name": "MC-Server-List",
+      "url": "https://github.com/tigertvgamingv2-design/MC-Server-List.git",
+      "language": "JavaScript",
+      "description": "A list of Minecraft servers"
+    },
+    {
+      "name": "discord",
+      "url": "https://github.com/tigertvgamingv2-design/discord.git",
+      "language": "JavaScript",
+      "description": "Discord-related project"
+    },
+    {
+      "name": "Tesco-Cafe-prototype",
+      "url": "https://github.com/tigertvgamingv2-design/Tesco-Cafe-prototype.git",
+      "language": "HTML",
+      "description": "Prototype for Tesco Cafe ordering system"
+    },
+    {
+      "name": "3X3-Hammer-Pickaxe",
+      "url": "https://github.com/tigertvgamingv2-design/3X3-Hammer-Pickaxe.git",
+      "language": "Java",
+      "description": "Minecraft plugin - 3x3 hammer pickaxe tool"
+    },
+    {
+      "name": "Pie-Chart",
+      "url": "https://github.com/tigertvgamingv2-design/Pie-Chart.git",
+      "language": "Java",
+      "description": "Minecraft plugin - Pie chart visualization"
+    },
+    {
+      "name": "BankNote",
+      "url": "https://github.com/tigertvgamingv2-design/BankNote.git",
+      "language": "Java",
+      "description": "Minecraft plugin - Banking/economy system"
+    },
+    {
+      "name": "Shard-System",
+      "url": "https://github.com/tigertvgamingv2-design/Shard-System.git",
+      "language": "Java",
+      "description": "Minecraft plugin - Shard/dimension management system"
+    },
+    {
+      "name": "nodes",
+      "url": "https://github.com/tigertvgamingv2-design/nodes.git",
+      "language": "Kotlin",
+      "description": "Kotlin-based node system"
+    }
+  ],
+  "updateSchedule": "hourly",
+  "localPath": "./projects"
+}
