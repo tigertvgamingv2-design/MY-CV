@@ -1,0 +1,535 @@
+{
+  "name": "Blake Jason Shepherd",
+  "location": "Margate, Kent",
+  "email": "blake66@live.co.uk",
+  "phone": "07387 874568",
+  "experience": [
+    {
+      "role": "Software Developer",
+      "company": "Independent / Self-employed",
+      "type": "Technology",
+      "period": "Present",
+      "summary": "Design, build and maintain software for game servers and online communities. Coding for over 10 years.",
+      "highlights": [
+        "Built a suite of Spigot/Paper Minecraft plugins in Java with Maven, including a modular plugin platform with a web dashboard",
+        "Built a prototype café kitchen display in Node.js that keeps orders in sync across tablets and screens, then put it forward at work as an improvement on the current system",
+        "Built a Discord bot in Node.js that tracks players and posts live match results",
+        "Added licence-key verification to commercial plugins",
+        "Built this CV as a React and Node.js web app, with live GitHub data and Discord alerts"
+      ],
+      "tags": [
+        "Java",
+        "Node.js",
+        "React",
+        "JavaScript",
+        "Kotlin",
+        "C#",
+        "C++"
+      ]
+    },
+    {
+      "role": "Café Team Member",
+      "company": "Tesco Café",
+      "type": "Hospitality",
+      "period": "2023 – Present",
+      "summary": "Work in a busy in-store café as part of a team of 16, regularly carrying out team leader duties as a team member.",
+      "highlights": [
+        "Complete the end-of-week sales, manage stock and place orders for the café",
+        "Open and close the café, and run day-to-day operations when the Café Manager is away",
+        "Coach and train colleagues, helping the café meet its weekly business and financial targets",
+        "Deliver Health & Safety and Food Safety training so the café stays clean, safe and legally compliant",
+        "Check food and drink quality against menu standards before it reaches customers",
+        "Upsell menu extras and encourage the team to do the same",
+        "Look after customers, handling feedback and resolving issues on shift"
+      ],
+      "tags": [
+        "End-of-week sales",
+        "Stock & ordering",
+        "Coaching & training",
+        "Food safety",
+        "Health & safety",
+        "Customer service"
+      ]
+    },
+    {
+      "role": "Director",
+      "company": "MCFreeHosting LTD",
+      "type": "Technology",
+      "period": "Oct 2018 – 2024",
+      "summary": "Founded and ran a hosting company offering affordable web hosting and free, limited game servers.",
+      "highlights": [
+        "Responsible for the whole company: operations, infrastructure and the volunteer team",
+        "Managed our server hardware and networking in a local data centre",
+        "Recruited, organised and led volunteers who helped deliver the service"
+      ],
+      "tags": [
+        "Servers",
+        "Networking",
+        "Leadership",
+        "Customer support"
+      ],
+      "minor": true
+    },
+    {
+      "role": "Director",
+      "company": "Twistic Limited",
+      "type": "Business",
+      "period": "Oct 2018 – 2024",
+      "summary": "Ran a small local clothing business supplying wholesale stock to customers in bulk.",
+      "highlights": [
+        "Handled sourcing, sales and customer relationships",
+        "Managed stock and bulk orders alongside full-time work"
+      ],
+      "tags": [
+        "Sales",
+        "Stock management",
+        "Entrepreneurship"
+      ],
+      "minor": true
+    },
+    {
+      "role": "Chef",
+      "company": "Toby Carvery",
+      "type": "Hospitality",
+      "period": "Jan 2019 – 2023",
+      "summary": "Full-time chef cooking and plating food to a consistently high standard.",
+      "highlights": [
+        "Made sure every dish left the kitchen to a standard guests were happy with",
+        "Worked quickly and accurately during busy carvery service"
+      ],
+      "tags": [
+        "Cooking",
+        "Food safety",
+        "Service"
+      ]
+    },
+    {
+      "role": "Kitchen Porter",
+      "company": "St Lawrence Ground, Canterbury",
+      "type": "Hospitality",
+      "period": "Nov 2018 – Jan 2019",
+      "summary": "Part-time kitchen porter at Kent's county cricket ground.",
+      "highlights": [
+        "Kept dishes, equipment and kitchen areas to a high standard of cleanliness on event days"
+      ],
+      "tags": [
+        "Hygiene",
+        "Teamwork"
+      ]
+    },
+    {
+      "role": "Kitchen Porter → Acting Head KP & Supervisor",
+      "company": "Dreamland Margate",
+      "type": "Hospitality",
+      "period": "May 2017 – Oct 2018",
+      "summary": "Promoted from Kitchen Porter to acting Head KP and Supervisor while the Head KP was off sick.",
+      "highlights": [
+        "Led a team of 8, keeping standards high and making sure work was done properly",
+        "Supervised across three sites: the Cinque Ports pub, the Dreamland kitchen and the food units",
+        "Cooked and served food on many of the units during busy park days"
+      ],
+      "tags": [
+        "Team leadership",
+        "Supervision",
+        "Multi-site",
+        "Food service"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Development",
+      "items": [
+        "Java (Spigot/Paper API, Maven)",
+        "JavaScript & Node.js",
+        "React & Vite",
+        "Kotlin (Gradle)",
+        "C# (WinForms)",
+        "C++ (CMake)",
+        "HTML, CSS & web UIs",
+        "Git & GitHub"
+      ]
+    },
+    {
+      "group": "Infrastructure",
+      "items": [
+        "Server & network administration",
+        "Data centre hosting",
+        "Game server hosting",
+        "PC hardware installation & repair",
+        "Software installation & maintenance"
+      ]
+    },
+    {
+      "group": "Leadership",
+      "items": [
+        "Supervising a team (8 at Dreamland)",
+        "Coaching & training staff",
+        "Opening & closing",
+        "Covering for the manager",
+        "Keeping standards high"
+      ]
+    },
+    {
+      "group": "Hospitality",
+      "items": [
+        "End-of-week sales",
+        "Stock control & ordering",
+        "Health & Safety and Food Safety training",
+        "Cooking & food service",
+        "Commercial kitchen operations",
+        "Level 2 food hygiene certificate",
+        "Upselling",
+        "Customer service"
+      ]
+    },
+    {
+      "group": "Personal",
+      "items": [
+        "Teamwork",
+        "Reliability",
+        "Fast learner",
+        "Problem solving"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "East Kent College",
+      "location": "Broadstairs",
+      "period": "Jul 2015 – Jul 2017",
+      "featured": [
+        {
+          "title": "Installing & Maintaining Computer Hardware",
+          "award": "BTEC First",
+          "grade": "Distinction"
+        },
+        {
+          "title": "Installing & Maintaining Computer Software",
+          "award": "BTEC First",
+          "grade": "Distinction"
+        },
+        {
+          "title": "Diploma in Construction",
+          "award": "BTEC First",
+          "grade": "Pass"
+        },
+        {
+          "title": "Health & Hygiene",
+          "award": "Certificate of Achievement",
+          "grade": "Level 2 Pass"
+        }
+      ],
+      "units": [
+        "Software Development",
+        "Mobile Apps Development",
+        "Technology Systems",
+        "The Online World",
+        "Multimedia Products Development",
+        "A Digital Portfolio",
+        "Information & Communication",
+        "Principles of Applied Science"
+      ],
+      "other": "GCSEs in Mathematics, English Language, English Literature and Citizenship Studies; Functional Skills Mathematics (Level 1) and English (Level 2)."
+    },
+    {
+      "institution": "Thanet Skills Studio",
+      "location": "Thanet",
+      "period": "",
+      "featured": [],
+      "units": [],
+      "other": "Completed a course in construction."
+    }
+  ],
+  "references": "Available on request.",
+  "github": "https://github.com/tigertvgamingv2-design",
+  "projects": [
+    {
+      "name": "Café Kitchen Display",
+      "repo": "Tesco-Cafe-prototype",
+      "lang": "Node.js",
+      "description": "A working prototype I built on my own initiative to improve on the kitchen display we use at work, and put forward for consideration. One computer runs the server, and every tablet or screen on the Wi-Fi shares the same live orders. It has separate kitchen, drinks and runner views, plus a self-order kiosk that passes allergies on to every screen. Automated tests cover the server and the screens. Independent prototype, not an official Tesco product.",
+      "tags": [
+        "Node.js",
+        "Real-time",
+        "Self-order kiosk",
+        "Automated tests",
+        "Prototype"
+      ],
+      "featured": true,
+      "short": "Prototype order system linking kitchen, drinks and runner screens live, with a self-order kiosk.",
+      "images": [
+        {
+          "src": "/projects/cafe-kitchen.webp",
+          "alt": "Kitchen screen showing live order tickets with timers and red allergy warnings"
+        },
+        {
+          "src": "/projects/cafe-kiosk.webp",
+          "alt": "Self-order kiosk showing the lunch menu"
+        }
+      ],
+      "imageNote": "Real screens, shown with a made-up menu and stock photos.",
+      "demo": true,
+      "testsBadge": "https://github.com/tigertvgamingv2-design/Tesco-Cafe-prototype/actions/workflows/tests.yml/badge.svg"
+    },
+    {
+      "name": "Shard",
+      "repo": "Shard-System",
+      "lang": "Java",
+      "description": "Modular Minecraft server platform: load, enable, reload and unload feature modules in-game without restarting, with built-in features and an optional web admin dashboard.",
+      "tags": [
+        "Java",
+        "Plugin architecture",
+        "Web dashboard"
+      ],
+      "featured": true,
+      "short": "Modular Minecraft server platform: load and reload features live, with a web admin dashboard.",
+      "images": [
+        {
+          "src": "/projects/shard-overview.webp",
+          "alt": "Shard web dashboard overview with players, uptime and memory"
+        },
+        {
+          "src": "/projects/shard-shards.webp",
+          "alt": "Shard management page listing installed modules"
+        }
+      ],
+      "imageNote": "Real dashboard, shown with demo data."
+    },
+    {
+      "name": "This CV Website",
+      "lang": "React",
+      "short": "React and Express web app with an interactive terminal, command palette and Discord alerts.",
+      "description": "The site you are looking at. A React front end with an interactive terminal, command palette and searchable projects, on a Node.js and Express server with a cached GitHub feed and Discord contact alerts. Built with AI assistance.",
+      "tags": [
+        "React",
+        "Vite",
+        "Express",
+        "REST API",
+        "AI-assisted"
+      ],
+      "featured": true,
+      "images": [
+        {
+          "src": "/projects/cv-website.webp",
+          "alt": "Home page of this CV website"
+        }
+      ]
+    },
+    {
+      "name": "Bank Notes",
+      "repo": "BankNote",
+      "lang": "Java",
+      "description": "Spigot/Paper plugin that turns in-game money into physical, redeemable notes. Unique IDs prevent duplication exploits; GUI editor, money pouches, live balance menu, Vault/EssentialsX and PlaceholderAPI support.",
+      "tags": [
+        "Java",
+        "Spigot",
+        "GUI",
+        "Economy"
+      ],
+      "short": "Plugin that turns in-game money into redeemable notes, with protection against duplication."
+    },
+    {
+      "name": "LoL Match Announcer",
+      "repo": "discord",
+      "lang": "JavaScript",
+      "description": "Discord bot that posts a message whenever a tracked League of Legends player wins or loses a game, using OP.GG match data so no Riot API key is needed.",
+      "tags": [
+        "Node.js",
+        "Discord API",
+        "Bot"
+      ],
+      "short": "Discord bot that posts match results, player stats and leaderboards."
+    },
+    {
+      "name": "PieChart",
+      "repo": "Pie-Chart",
+      "lang": "Java",
+      "description": "Server performance tool that shows a live breakdown of nearby block entities and mobs to help admins find sources of lag.",
+      "tags": [
+        "Java",
+        "Performance",
+        "Admin tools"
+      ],
+      "short": "Server tool that shows nearby entities to help admins find lag."
+    },
+    {
+      "name": "3x3 Hammer Pickaxe",
+      "repo": "3X3-Hammer-Pickaxe",
+      "lang": "Java",
+      "description": "Limited-use tool that mines a 3x3x3 area, respecting other plugins by firing normal block-break events, with licence verification.",
+      "tags": [
+        "Java",
+        "Spigot",
+        "Licensing"
+      ],
+      "short": "Limited-use area-mining tool that respects other plugins’ protections."
+    }
+  ],
+  "techStack": [
+    "Java",
+    "Node.js",
+    "JavaScript",
+    "Kotlin",
+    "C#",
+    "C++",
+    "React",
+    "HTML & CSS",
+    "Maven",
+    "Gradle",
+    "Git",
+    "Spigot / Paper",
+    "Discord API",
+    "Server admin",
+    "Networking"
+  ],
+  "versions": {
+    "developer": {
+      "headline": "Software Developer · Java & Node.js",
+      "pageTitle": "Blake Shepherd - Software Developer CV",
+      "pageDescription": "Blake Shepherd, software developer in Margate, Kent. Java, Node.js and React projects.",
+      "summary": "Software developer with over 10 years of coding experience, building practical tools in Java, Node.js and React. My work ranges from a modular Minecraft server platform with its own web dashboard to a multi-screen café ordering prototype. I also bring hands-on server and networking experience, and the reliability and teamwork that come from years in busy kitchens. BTEC-qualified in IT, with Distinctions in computer hardware and software.",
+      "sections": [
+        "projects",
+        "experience",
+        "skills",
+        "education",
+        "achievements",
+        "contact"
+      ],
+      "stats": [
+        {
+          "value": "10+",
+          "label": "Years coding"
+        },
+        {
+          "value": "7",
+          "label": "Projects to explore"
+        },
+        {
+          "value": "6",
+          "label": "Languages used"
+        },
+        {
+          "value": "8",
+          "label": "Team members led"
+        }
+      ],
+      "experience": [
+        "Independent / Self-employed",
+        "Tesco Café",
+        "MCFreeHosting LTD",
+        "Twistic Limited",
+        "Toby Carvery",
+        "St Lawrence Ground, Canterbury",
+        "Dreamland Margate"
+      ],
+      "skills": [
+        "Development",
+        "Infrastructure",
+        "Leadership",
+        "Personal"
+      ],
+      "achievements": [
+        {
+          "title": "Stepped up to Supervisor",
+          "detail": "Went from Kitchen Porter to acting Head KP and Supervisor at Dreamland Margate, managing a team of 8."
+        },
+        {
+          "title": "Bronze Duke of Edinburgh's Award",
+          "detail": "Completed the Bronze award — expedition, volunteering, physical and skills sections."
+        },
+        {
+          "title": "Work experience — Wilkinsons",
+          "detail": "Two-week placement as a Floor Assistant."
+        }
+      ],
+      "interests": [
+        "Software development",
+        "Servers & networking",
+        "Gaming communities",
+        "Cooking"
+      ],
+      "contactLead": "Looking for a developer who builds practical software and sees it through? I’d love to hear from you."
+    },
+    "cafe": {
+      "headline": "Café & Kitchen Team Member",
+      "pageTitle": "Blake Shepherd - Cafe and Kitchen CV",
+      "pageDescription": "Blake Shepherd, café and kitchen team member in Margate, Kent. Chef, café and supervisory experience.",
+      "summary": "Hard-working café and kitchen team member with over 9 years in hospitality, from kitchen porter to chef. At Tesco Café I carry out team leader duties alongside my own role: end-of-week sales, stock and ordering, training colleagues and running the café when the manager is away. Before that I stepped up to acting Head KP and Supervisor at Dreamland Margate, managing a team of 8. I hold a Level 2 food hygiene certificate.",
+      "sections": [
+        "experience",
+        "skills",
+        "education",
+        "achievements",
+        "contact"
+      ],
+      "stats": [
+        {
+          "value": "9+",
+          "label": "Years in hospitality"
+        },
+        {
+          "value": "8",
+          "label": "Team members led"
+        },
+        {
+          "value": "16",
+          "label": "In my current café team"
+        },
+        {
+          "value": "Level 2",
+          "label": "Food hygiene"
+        }
+      ],
+      "experience": [
+        "Tesco Café",
+        "Toby Carvery",
+        "St Lawrence Ground, Canterbury",
+        "Dreamland Margate"
+      ],
+      "skills": [
+        "Hospitality",
+        "Leadership",
+        "Personal"
+      ],
+      "achievements": [
+        {
+          "title": "Stepped up to Supervisor",
+          "detail": "Went from Kitchen Porter to acting Head KP and Supervisor at Dreamland Margate, managing a team of 8."
+        },
+        {
+          "title": "Designed a kitchen display",
+          "detail": "Built a working prototype in my own time to improve how orders reach the kitchen, and put it forward at work."
+        },
+        {
+          "title": "Bronze Duke of Edinburgh's Award",
+          "detail": "Completed the Bronze award — expedition, volunteering, physical and skills sections."
+        },
+        {
+          "title": "Work experience — Wilkinsons",
+          "detail": "Two-week placement as a Floor Assistant."
+        }
+      ],
+      "interests": [
+        "Cooking",
+        "Technology",
+        "Gaming communities"
+      ],
+      "glance": [
+        "End-of-week sales",
+        "Stock control & ordering",
+        "Opening & closing",
+        "Training colleagues",
+        "Covering for the manager",
+        "Level 2 food hygiene"
+      ],
+      "contactLead": "Looking for someone reliable who knows a busy café and takes on extra responsibility? I’d love to hear from you.",
+      "hide": [
+        "projects",
+        "github",
+        "techStack"
+      ]
+    }
+  }
+}
