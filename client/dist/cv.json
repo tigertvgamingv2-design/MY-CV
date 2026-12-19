@@ -364,6 +364,19 @@
         "Licensing"
       ],
       "short": "Limited-use area-mining tool that respects other plugins’ protections."
+    },
+    {
+      "name": "MC Server List",
+      "repo": "mc-server-list",
+      "lang": "Node.js",
+      "description": "A web-based Minecraft server list that displays active servers with player counts, server status, and latency checks. Built with Node.js and Express, featuring real-time server polling and a clean, responsive UI.",
+      "tags": [
+        "Node.js",
+        "Express",
+        "Minecraft",
+        "Web app"
+      ],
+      "short": "Web-based Minecraft server list with real-time status and player counts."
     }
   ],
   "techStack": [
