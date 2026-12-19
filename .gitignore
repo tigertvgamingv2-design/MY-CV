@@ -44,8 +44,7 @@ cv-full.zip
 client.zip
 projects.json
 projects/
-kitchen-display/data/archive/
-kitchen-display/public/photos-inbox/
+kitchen-display/
 pdf/
 
 # Session files
