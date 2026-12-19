@@ -29,7 +29,7 @@ export default function App() {
       })
       .catch(() => {
         // Fall back to static JSON file
-        return fetch('/MY-CV/cv.json')
+        return fetch('/cv.json')
           .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
           .then((data) => {
             document.title = data.pageTitle || 'Blake Shepherd - CV';
