@@ -11,8 +11,15 @@ import CommandPalette from './components/CommandPalette.jsx';
 import Contact from './components/Contact.jsx';
 import TechStrip from './components/TechStrip.jsx';
 import PrintCV from './components/PrintCV.jsx';
+import SkillsRadar from './components/SkillsRadar.jsx';
+import AchievementsTimeline from './components/AchievementsTimeline.jsx';
+import LiveChatbot from './components/LiveChatbot.jsx';
+import SkillsByProject from './components/SkillsByProject.jsx';
+import CodeSnippet from './components/CodeSnippet.jsx';
+import ExperienceChart from './components/ExperienceChart.jsx';
 import { AppProvider, useApp } from './context.jsx';
 import { useReveal, useSpotlight } from './hooks.js';
+import './styles/features.css';
 
 export default function App() {
   const [cv, setCv] = useState(null);
@@ -80,6 +87,17 @@ function Page() {
           const Section = SECTIONS[id];
           return <Section key={id} />;
         })}
+        <section className="section section--alt reveal">
+          <div className="container">
+            <div className="features-grid">
+              <SkillsRadar />
+              <ExperienceChart experience={cv.experience} />
+            </div>
+          </div>
+        </section>
+        <CodeSnippet />
+        <SkillsByProject projects={cv.projects} />
+        <AchievementsTimeline achievements={cv.achievements} />
       </main>
       <Footer />
       <a href="#about" className={`to-top ${progress > 0.15 ? 'show' : ''}`} aria-label="Back to top">↑</a>
@@ -87,6 +105,7 @@ function Page() {
       {demoOpen && <Suspense fallback={null}><LiveDemo /></Suspense>}
       <CommandPalette />
       <PrintCV />
+      <LiveChatbot />
     </>
   );
 }
