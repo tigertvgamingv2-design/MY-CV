@@ -20,11 +20,21 @@ export default function App() {
 
   useEffect(() => {
     const version = window.location.pathname.split('/')[1];
+    // Try API first (for local development), fall back to static JSON file (for GitHub Pages)
     fetch(`/api/cv?version=${encodeURIComponent(version)}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
       .then((data) => {
-        document.title = data.pageTitle; // also the suggested PDF file name
+        document.title = data.pageTitle;
         setCv(data);
+      })
+      .catch(() => {
+        // Fall back to static JSON file
+        return fetch('/MY-CV/cv.json')
+          .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
+          .then((data) => {
+            document.title = data.pageTitle || 'Blake Shepherd - CV';
+            setCv(data);
+          });
       })
       .catch((e) => setError(e.message));
   }, []);
