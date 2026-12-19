@@ -28,8 +28,9 @@ export default function App() {
         setCv(data);
       })
       .catch(() => {
-        // Fall back to static JSON file
-        return fetch('/cv.json')
+        // Fall back to static JSON file - use BASE_URL to handle subdirectory
+        const cvPath = `${import.meta.env.BASE_URL}cv.json`;
+        return fetch(cvPath)
           .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
           .then((data) => {
             document.title = data.pageTitle || 'Blake Shepherd - CV';
