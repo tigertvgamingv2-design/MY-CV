@@ -178,6 +178,11 @@ if (existsSync(CLIENT_DIST)) {
   app.use(express.static(CLIENT_DIST, { index: false }));
   // Each version gets its own title and description, so shared links preview correctly.
   app.get('*', async (req, res) => {
+    // Don't serve HTML for actual files (has an extension)
+    if (path.extname(req.path)) {
+      return res.status(404).send('Not found');
+    }
+    
     const html = await readFile(path.join(CLIENT_DIST, 'index.html'), 'utf8');
     try {
       const cv = await loadVersion(req.path.split('/')[1]);
