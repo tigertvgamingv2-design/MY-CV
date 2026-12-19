@@ -11,6 +11,11 @@
   border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
+/* Add right padding to main to avoid chatbot overlap on desktop */
+main {
+  padding-right: 100px;
+}
+
 .features-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -235,7 +240,7 @@
   cursor: pointer;
   box-shadow: 0 4px 12px rgba(124, 109, 252, 0.3);
   transition: all 0.3s ease;
-  z-index: 1000;
+  z-index: 10;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -259,7 +264,7 @@
   flex-direction: column;
   box-shadow: 0 8px 32px rgba(124, 109, 252, 0.2);
   animation: slideUp 0.3s ease;
-  z-index: 1000;
+  z-index: 10;
 }
 
 @keyframes slideUp {
@@ -397,6 +402,10 @@
 }
 
 @media (max-width: 768px) {
+  main {
+    padding-right: 0;
+  }
+
   .timeline::before {
     left: 0;
   }
